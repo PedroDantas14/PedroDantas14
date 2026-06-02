@@ -38,7 +38,7 @@ Sou **Desenvolvedor Fullstack**, com experiência no desenvolvimento e manutenç
 
 ---
 
-### 📊 Estatísticas do GitHub (Pepositórios Públicos e privados)
+### 📊 Estatísticas do GitHub (Repositórios Públicos e privados)
 <div align="center">
   
 ### 📈 Minhas Métricas
