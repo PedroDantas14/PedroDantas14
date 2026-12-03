@@ -8,9 +8,6 @@
   <a href="https://www.linkedin.com/in/pedro-alves-desenvolvedor/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/PedroDantas14" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
 </p>
 
 ---
@@ -119,12 +116,6 @@ Utilizo ferramentas de IA para auxiliar em atividades como:
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=PedroDantas14&theme=tokyonight" alt="GitHub Streak"/>
 </div>
-
-<p align="center">
-  <a href="https://github.com/PedroDantas14">
-    <img src="https://img.shields.io/badge/Ver%20meu%20perfil-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
 
 ---
 
